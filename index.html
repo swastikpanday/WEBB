@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ef">
+  <title>Thakali House — Menu & Order</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Thakali House home"><span class="brand-mark">TH</span><span>THAKALI HOUSE<small>KATHMANDU · NEPALI KITCHEN</small></span></a>
+    <nav><a href="#menu">Menu</a><a href="#about">Our kitchen</a><button class="cart-link" id="open-cart">Your order <span id="cart-count">0</span></button></nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">A little taste of home</p><h1>Good food.<br><em>Good company.</em></h1><p>Comforting Nepali favourites, made fresh and ready for your table.</p><a class="button button-dark" href="#menu">Explore the menu <span>↓</span></a></div>
+      <div class="hero-art" role="img" aria-label="Illustration of a traditional Nepali meal"><div class="sun"></div><div class="plate"><div class="rice"></div><div class="curry curry-one"></div><div class="curry curry-two"></div><div class="greens"></div><div class="pickle"></div></div><span class="art-note">Freshly made<br>every day</span></div>
+      <div class="hero-foot"><span>OPEN DAILY · 10:00 AM — 9:00 PM</span><span>THAMEL, KATHMANDU</span></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading"><div><p class="eyebrow">Made with care</p><h2>What sounds good?</h2></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Find a dish…" aria-label="Search menu"></label></div>
+      <div class="filters" id="filters" aria-label="Menu categories"></div>
+      <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="about" id="about"><div class="about-stamp">LOCAL<br>FRESH<br>NEPALI</div><div><p class="eyebrow">From our kitchen</p><h2>Simple ingredients.<br>Big-hearted cooking.</h2><p>We bring together the flavours we grew up with—slow-cooked curries, warm spices, and plenty to share. Everything is prepared fresh, right here in Kathmandu.</p></div><div class="about-detail"><span>01 / 03</span><p>Made fresh<br>when you order</p><span class="detail-line"></span></div></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">TH</span><span>THAKALI HOUSE<small>KATHMANDU · NEPALI KITCHEN</small></span></a><p>Made for sharing. © 2026 Thakali House</p><a href="tel:+9779740838504">Call us · 9740838504</a></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="overlay" id="overlay" hidden>
+    <aside class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <div class="cart-head"><div><p class="eyebrow">Almost there</p><h2 id="cart-title">Your order</h2></div><button class="close-button" id="close-cart" aria-label="Close order">×</button></div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-bottom"><div class="cart-total"><span>Subtotal</span><strong id="cart-total">Rs 0</strong></div><p class="cart-hint">Delivery details and any delivery fee can be confirmed on WhatsApp.</p><button class="button button-dark checkout" id="checkout">Continue on WhatsApp <span>↗</span></button><button class="clear-cart" id="clear-cart">Clear order</button></div>
+    </aside>
+  </div>
+</body>
+</html>
